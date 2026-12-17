@@ -1,0 +1,1082 @@
+[
+ {
+  "arm": "KEEP37_IND_OFF",
+  "n_features": 37,
+  "feature_columns": [
+   "PacketCount",
+   "ByteCount",
+   "SynCount",
+   "AckCount",
+   "FinCount",
+   "RstCount",
+   "SynRatio",
+   "AckRatio",
+   "FinRatio",
+   "RstRatio",
+   "UdpRatio",
+   "IcmpRatio",
+   "ActiveFlowCount",
+   "UniqueSourcePortCount",
+   "UniqueDestinationPortCount",
+   "UniqueDestinationCount",
+   "FlowDurationMilliseconds",
+   "AveragePacketSize",
+   "PacketsPerSecond",
+   "BytesPerSecond",
+   "QosLatencyAvgMs",
+   "QosJitterAvgMs",
+   "QosPacketLossAvgPercent",
+   "QosUptimeRatioPercent",
+   "QosReachabilityTransitionCount",
+   "QosAverageOfflineDurationSeconds",
+   "QosOfflineDeviceCount",
+   "QosReachableDeviceCount",
+   "PacketRateDeviationFromWindowAvg",
+   "ByteRateDeviationFromWindowAvg",
+   "LatencyDeviationFromDeviceBaselineMs",
+   "PacketRateDeviationFromDeviceBaselinePercent",
+   "ByteRateDeviationFromDeviceBaselinePercent",
+   "LatencyDeviationFromNetworkBaselineMs",
+   "PacketRateDeviationFromNetworkBaselinePercent",
+   "ByteRateDeviationFromNetworkBaselinePercent",
+   "WindowSeconds"
+  ],
+  "smoke": false,
+  "elapsed_sec": 1006.9742890000052,
+  "soft_voting": {
+   "overall_test": {
+    "macro_f1_rb": 0.6060850666519433,
+    "balanced_accuracy_rb": 0.5976080342298244,
+    "global_mcc_unweighted": -0.13835861817654946,
+    "recall_Normal": 0.24653607262302915,
+    "recall_NetworkFault": 0.779205138498595,
+    "recall_CyberAttack": 0.18134189319625582,
+    "FTAR": 0.0004014452027298274,
+    "confusion_matrix": {
+     "labels": [
+      "Normal",
+      "NetworkFault",
+      "CyberAttack"
+     ],
+     "matrix": [
+      [
+       2064,
+       1258,
+       5050
+      ],
+      [
+       549,
+       1941,
+       1
+      ],
+      [
+       182348,
+       4,
+       40393
+      ]
+     ],
+     "sum": 233608
+    },
+    "n_rows": 233608
+   },
+   "focus_runs": [
+    {
+     "ExperimentRunId": 1055,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_WEB_TRAFFIC",
+     "n_rows": 3319,
+     "correct_class_recall": 0.06869539017776438,
+     "error_rate": 0.9313046098222356,
+     "n_correct": 228,
+     "pred_dist": {
+      "Normal": 228,
+      "NetworkFault": 351,
+      "CyberAttack": 2740
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1088,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_DENIAL_OF_SERVICE",
+     "n_rows": 136975,
+     "correct_class_recall": 0.0,
+     "error_rate": 1.0,
+     "n_correct": 0,
+     "pred_dist": {
+      "Normal": 136973,
+      "NetworkFault": 2
+     },
+     "focus": true
+    }
+   ],
+   "all_run_metrics": [
+    {
+     "ExperimentRunId": 1054,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_IDLE",
+     "n_rows": 3611,
+     "correct_class_recall": 0.21656050955414013,
+     "error_rate": 0.7834394904458599,
+     "n_correct": 782,
+     "pred_dist": {
+      "Normal": 782,
+      "NetworkFault": 907,
+      "CyberAttack": 1922
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1055,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_WEB_TRAFFIC",
+     "n_rows": 3319,
+     "correct_class_recall": 0.06869539017776438,
+     "error_rate": 0.9313046098222356,
+     "n_correct": 228,
+     "pred_dist": {
+      "Normal": 228,
+      "NetworkFault": 351,
+      "CyberAttack": 2740
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1062,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_PACKET_LOSS",
+     "n_rows": 823,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 823,
+     "pred_dist": {
+      "NetworkFault": 823
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1066,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_FILE_TRANSFER",
+     "n_rows": 1442,
+     "correct_class_recall": 0.7309292649098474,
+     "error_rate": 0.26907073509015256,
+     "n_correct": 1054,
+     "pred_dist": {
+      "Normal": 1054,
+      "CyberAttack": 388
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1068,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_LATENCY_DEGRADATION",
+     "n_rows": 840,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 840,
+     "pred_dist": {
+      "NetworkFault": 840
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1086,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_CONNECTION_DROP",
+     "n_rows": 828,
+     "correct_class_recall": 0.3357487922705314,
+     "error_rate": 0.6642512077294687,
+     "n_correct": 278,
+     "pred_dist": {
+      "NetworkFault": 278,
+      "Normal": 549,
+      "CyberAttack": 1
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1087,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_RECONNAISSANCE",
+     "n_rows": 75947,
+     "correct_class_recall": 0.40329440267555006,
+     "error_rate": 0.5967055973244499,
+     "n_correct": 30629,
+     "pred_dist": {
+      "Normal": 45316,
+      "CyberAttack": 30629,
+      "NetworkFault": 2
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1088,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_DENIAL_OF_SERVICE",
+     "n_rows": 136975,
+     "correct_class_recall": 0.0,
+     "error_rate": 1.0,
+     "n_correct": 0,
+     "pred_dist": {
+      "Normal": 136973,
+      "NetworkFault": 2
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1094,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_MALWARE_LIKE",
+     "n_rows": 2293,
+     "correct_class_recall": 0.9742695159180114,
+     "error_rate": 0.025730484081988636,
+     "n_correct": 2234,
+     "pred_dist": {
+      "CyberAttack": 2234,
+      "Normal": 59
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1095,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_BRUTE_FORCE",
+     "n_rows": 494,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 494,
+     "pred_dist": {
+      "CyberAttack": 494
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1097,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_SPOOFING",
+     "n_rows": 7036,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 7036,
+     "pred_dist": {
+      "CyberAttack": 7036
+     },
+     "focus": false
+    }
+   ],
+   "cm_png": "arms/KEEP37_IND_OFF/cm_SOFT_VOTING_TREE_KEEP37_IND_OFF.png",
+   "predictions_csv": "arms/KEEP37_IND_OFF/test_predictions.csv"
+  },
+  "qad_edgeids": {
+   "overall_test": {
+    "macro_f1_rb": 0.6075318414880325,
+    "balanced_accuracy_rb": 0.5872891193385944,
+    "global_mcc_unweighted": -0.126833146937758,
+    "recall_Normal": 0.25812231247013856,
+    "recall_NetworkFault": 0.6969088719389803,
+    "recall_CyberAttack": 0.2600237940245572,
+    "FTAR": 0.2095543958249699,
+    "confusion_matrix": {
+     "labels": [
+      "Normal",
+      "NetworkFault",
+      "CyberAttack"
+     ],
+     "matrix": [
+      [
+       2161,
+       167,
+       6044
+      ],
+      [
+       233,
+       1736,
+       522
+      ],
+      [
+       164822,
+       4,
+       57919
+      ]
+     ],
+     "sum": 233608
+    },
+    "n_rows": 233608
+   },
+   "focus_runs": [
+    {
+     "ExperimentRunId": 1055,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_WEB_TRAFFIC",
+     "n_rows": 3319,
+     "correct_class_recall": 0.059355227478156074,
+     "error_rate": 0.940644772521844,
+     "n_correct": 197,
+     "pred_dist": {
+      "Normal": 197,
+      "NetworkFault": 54,
+      "CyberAttack": 3068
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1088,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_DENIAL_OF_SERVICE",
+     "n_rows": 136975,
+     "correct_class_recall": 3.650301149844862e-05,
+     "error_rate": 0.9999634969885015,
+     "n_correct": 5,
+     "pred_dist": {
+      "Normal": 136968,
+      "CyberAttack": 5,
+      "NetworkFault": 2
+     },
+     "focus": true
+    }
+   ],
+   "all_run_metrics": [
+    {
+     "ExperimentRunId": 1054,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_IDLE",
+     "n_rows": 3611,
+     "correct_class_recall": 0.24369980614788148,
+     "error_rate": 0.7563001938521186,
+     "n_correct": 880,
+     "pred_dist": {
+      "CyberAttack": 2618,
+      "Normal": 880,
+      "NetworkFault": 113
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1055,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_WEB_TRAFFIC",
+     "n_rows": 3319,
+     "correct_class_recall": 0.059355227478156074,
+     "error_rate": 0.940644772521844,
+     "n_correct": 197,
+     "pred_dist": {
+      "Normal": 197,
+      "NetworkFault": 54,
+      "CyberAttack": 3068
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1062,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_PACKET_LOSS",
+     "n_rows": 823,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 823,
+     "pred_dist": {
+      "NetworkFault": 823
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1066,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_FILE_TRANSFER",
+     "n_rows": 1442,
+     "correct_class_recall": 0.7517337031900139,
+     "error_rate": 0.24826629680998613,
+     "n_correct": 1084,
+     "pred_dist": {
+      "Normal": 1084,
+      "CyberAttack": 358
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1068,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_LATENCY_DEGRADATION",
+     "n_rows": 840,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 840,
+     "pred_dist": {
+      "NetworkFault": 840
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1086,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_CONNECTION_DROP",
+     "n_rows": 828,
+     "correct_class_recall": 0.08816425120772947,
+     "error_rate": 0.9118357487922706,
+     "n_correct": 73,
+     "pred_dist": {
+      "NetworkFault": 73,
+      "Normal": 233,
+      "CyberAttack": 522
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1087,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_RECONNAISSANCE",
+     "n_rows": 75947,
+     "correct_class_recall": 0.6351534622829078,
+     "error_rate": 0.3648465377170922,
+     "n_correct": 48238,
+     "pred_dist": {
+      "CyberAttack": 48238,
+      "Normal": 27707,
+      "NetworkFault": 2
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1088,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_DENIAL_OF_SERVICE",
+     "n_rows": 136975,
+     "correct_class_recall": 3.650301149844862e-05,
+     "error_rate": 0.9999634969885015,
+     "n_correct": 5,
+     "pred_dist": {
+      "Normal": 136968,
+      "CyberAttack": 5,
+      "NetworkFault": 2
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1094,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_MALWARE_LIKE",
+     "n_rows": 2293,
+     "correct_class_recall": 0.9358918447448757,
+     "error_rate": 0.06410815525512426,
+     "n_correct": 2146,
+     "pred_dist": {
+      "CyberAttack": 2146,
+      "Normal": 147
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1095,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_BRUTE_FORCE",
+     "n_rows": 494,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 494,
+     "pred_dist": {
+      "CyberAttack": 494
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1097,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_SPOOFING",
+     "n_rows": 7036,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 7036,
+     "pred_dist": {
+      "CyberAttack": 7036
+     },
+     "focus": false
+    }
+   ],
+   "cm_png": "arms/KEEP37_IND_OFF/cm_QAD_EDGEIDS_KEEP37_IND_OFF.png",
+   "predictions_csv": "arms/KEEP37_IND_OFF/test_predictions.csv"
+  },
+  "reinjection_audit": {
+   "arm": "KEEP37_IND_OFF",
+   "dropped_in_feature_columns": [
+    "QosAverageOfflineDurationSeconds",
+    "PacketRateDeviationFromDeviceBaselinePercent",
+    "LatencyDeviationFromDeviceBaselineMs",
+    "LatencyDeviationFromNetworkBaselineMs",
+    "ByteRateDeviationFromDeviceBaselinePercent",
+    "ByteRateDeviationFromNetworkBaselinePercent",
+    "PacketRateDeviationFromNetworkBaselinePercent"
+   ],
+   "qos_scorer_feature_names": [
+    "QosLatencyAvgMs",
+    "QosJitterAvgMs",
+    "QosPacketLossAvgPercent",
+    "QosUptimeRatioPercent",
+    "QosReachabilityTransitionCount",
+    "QosAverageOfflineDurationSeconds",
+    "QosOfflineDeviceCount",
+    "LatencyDeviationFromDeviceBaselineMs",
+    "LatencyDeviationFromNetworkBaselineMs",
+    "PacketRateDeviationFromWindowAvg",
+    "ByteRateDeviationFromWindowAvg",
+    "PacketRateDeviationFromDeviceBaselinePercent",
+    "ByteRateDeviationFromDeviceBaselinePercent",
+    "PacketRateDeviationFromNetworkBaselinePercent",
+    "ByteRateDeviationFromNetworkBaselinePercent"
+   ],
+   "protocol_scorer_feature_names": [
+    "SynCount",
+    "AckCount",
+    "FinCount",
+    "RstCount",
+    "SynRatio",
+    "AckRatio",
+    "FinRatio",
+    "RstRatio",
+    "UdpRatio",
+    "IcmpRatio",
+    "ActiveFlowCount",
+    "UniqueSourcePortCount",
+    "UniqueDestinationPortCount",
+    "UniqueDestinationCount"
+   ],
+   "probe_feats_had_drop7": [
+    "QosAverageOfflineDurationSeconds",
+    "PacketRateDeviationFromDeviceBaselinePercent",
+    "LatencyDeviationFromDeviceBaselineMs",
+    "LatencyDeviationFromNetworkBaselineMs",
+    "ByteRateDeviationFromDeviceBaselinePercent",
+    "ByteRateDeviationFromNetworkBaselinePercent",
+    "PacketRateDeviationFromNetworkBaselinePercent"
+   ],
+   "pass": true
+  }
+ },
+ {
+  "arm": "DROP7_CORE30_IND_OFF",
+  "n_features": 30,
+  "feature_columns": [
+   "PacketCount",
+   "ByteCount",
+   "SynCount",
+   "AckCount",
+   "FinCount",
+   "RstCount",
+   "SynRatio",
+   "AckRatio",
+   "FinRatio",
+   "RstRatio",
+   "UdpRatio",
+   "IcmpRatio",
+   "ActiveFlowCount",
+   "UniqueSourcePortCount",
+   "UniqueDestinationPortCount",
+   "UniqueDestinationCount",
+   "FlowDurationMilliseconds",
+   "AveragePacketSize",
+   "PacketsPerSecond",
+   "BytesPerSecond",
+   "QosLatencyAvgMs",
+   "QosJitterAvgMs",
+   "QosPacketLossAvgPercent",
+   "QosUptimeRatioPercent",
+   "QosReachabilityTransitionCount",
+   "QosOfflineDeviceCount",
+   "QosReachableDeviceCount",
+   "PacketRateDeviationFromWindowAvg",
+   "ByteRateDeviationFromWindowAvg",
+   "WindowSeconds"
+  ],
+  "smoke": false,
+  "elapsed_sec": 916.5801932000031,
+  "soft_voting": {
+   "overall_test": {
+    "macro_f1_rb": 0.6628517557892383,
+    "balanced_accuracy_rb": 0.661805406094691,
+    "global_mcc_unweighted": 0.009160678354043572,
+    "recall_Normal": 0.34304825609173434,
+    "recall_NetworkFault": 0.7607386591730229,
+    "recall_CyberAttack": 0.38985386877370987,
+    "FTAR": 0.2376555600160578,
+    "confusion_matrix": {
+     "labels": [
+      "Normal",
+      "NetworkFault",
+      "CyberAttack"
+     ],
+     "matrix": [
+      [
+       2872,
+       2597,
+       2903
+      ],
+      [
+       4,
+       1895,
+       592
+      ],
+      [
+       135895,
+       12,
+       86838
+      ]
+     ],
+     "sum": 233608
+    },
+    "n_rows": 233608
+   },
+   "focus_runs": [
+    {
+     "ExperimentRunId": 1055,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_WEB_TRAFFIC",
+     "n_rows": 3319,
+     "correct_class_recall": 0.16993070201868032,
+     "error_rate": 0.8300692979813197,
+     "n_correct": 564,
+     "pred_dist": {
+      "Normal": 564,
+      "NetworkFault": 999,
+      "CyberAttack": 1756
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1088,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_DENIAL_OF_SERVICE",
+     "n_rows": 136975,
+     "correct_class_recall": 0.009344770943602847,
+     "error_rate": 0.9906552290563971,
+     "n_correct": 1280,
+     "pred_dist": {
+      "Normal": 135693,
+      "CyberAttack": 1280,
+      "NetworkFault": 2
+     },
+     "focus": true
+    }
+   ],
+   "all_run_metrics": [
+    {
+     "ExperimentRunId": 1054,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_IDLE",
+     "n_rows": 3611,
+     "correct_class_recall": 0.2982553309332595,
+     "error_rate": 0.7017446690667405,
+     "n_correct": 1077,
+     "pred_dist": {
+      "Normal": 1077,
+      "NetworkFault": 1598,
+      "CyberAttack": 936
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1055,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_WEB_TRAFFIC",
+     "n_rows": 3319,
+     "correct_class_recall": 0.16993070201868032,
+     "error_rate": 0.8300692979813197,
+     "n_correct": 564,
+     "pred_dist": {
+      "Normal": 564,
+      "NetworkFault": 999,
+      "CyberAttack": 1756
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1062,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_PACKET_LOSS",
+     "n_rows": 823,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 823,
+     "pred_dist": {
+      "NetworkFault": 823
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1066,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_FILE_TRANSFER",
+     "n_rows": 1442,
+     "correct_class_recall": 0.8536754507628294,
+     "error_rate": 0.14632454923717064,
+     "n_correct": 1231,
+     "pred_dist": {
+      "Normal": 1231,
+      "CyberAttack": 211
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1068,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_LATENCY_DEGRADATION",
+     "n_rows": 840,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 840,
+     "pred_dist": {
+      "NetworkFault": 840
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1086,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_CONNECTION_DROP",
+     "n_rows": 828,
+     "correct_class_recall": 0.28019323671497587,
+     "error_rate": 0.7198067632850241,
+     "n_correct": 232,
+     "pred_dist": {
+      "NetworkFault": 232,
+      "CyberAttack": 592,
+      "Normal": 4
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1087,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_RECONNAISSANCE",
+     "n_rows": 75947,
+     "correct_class_recall": 0.9997893267673509,
+     "error_rate": 0.00021067323264911675,
+     "n_correct": 75931,
+     "pred_dist": {
+      "CyberAttack": 75931,
+      "NetworkFault": 10,
+      "Normal": 6
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1088,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_DENIAL_OF_SERVICE",
+     "n_rows": 136975,
+     "correct_class_recall": 0.009344770943602847,
+     "error_rate": 0.9906552290563971,
+     "n_correct": 1280,
+     "pred_dist": {
+      "Normal": 135693,
+      "CyberAttack": 1280,
+      "NetworkFault": 2
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1094,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_MALWARE_LIKE",
+     "n_rows": 2293,
+     "correct_class_recall": 0.9145224596598343,
+     "error_rate": 0.08547754034016575,
+     "n_correct": 2097,
+     "pred_dist": {
+      "CyberAttack": 2097,
+      "Normal": 196
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1095,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_BRUTE_FORCE",
+     "n_rows": 494,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 494,
+     "pred_dist": {
+      "CyberAttack": 494
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1097,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_SPOOFING",
+     "n_rows": 7036,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 7036,
+     "pred_dist": {
+      "CyberAttack": 7036
+     },
+     "focus": false
+    }
+   ],
+   "cm_png": "arms/DROP7_CORE30_IND_OFF/cm_SOFT_VOTING_TREE_DROP7_CORE30_IND_OFF.png",
+   "predictions_csv": "arms/DROP7_CORE30_IND_OFF/test_predictions.csv"
+  },
+  "qad_edgeids": {
+   "overall_test": {
+    "macro_f1_rb": 0.6666268402198795,
+    "balanced_accuracy_rb": 0.6512008504913083,
+    "global_mcc_unweighted": -0.037543830481437855,
+    "recall_Normal": 0.31951743908265645,
+    "recall_NetworkFault": 0.7498996386993175,
+    "recall_CyberAttack": 0.3915104716155245,
+    "FTAR": 0.24849458048976314,
+    "confusion_matrix": {
+     "labels": [
+      "Normal",
+      "NetworkFault",
+      "CyberAttack"
+     ],
+     "matrix": [
+      [
+       2675,
+       592,
+       5105
+      ],
+      [
+       4,
+       1868,
+       619
+      ],
+      [
+       135532,
+       6,
+       87207
+      ]
+     ],
+     "sum": 233608
+    },
+    "n_rows": 233608
+   },
+   "focus_runs": [
+    {
+     "ExperimentRunId": 1055,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_WEB_TRAFFIC",
+     "n_rows": 3319,
+     "correct_class_recall": 0.14914130762277794,
+     "error_rate": 0.8508586923772221,
+     "n_correct": 495,
+     "pred_dist": {
+      "Normal": 495,
+      "CyberAttack": 2822,
+      "NetworkFault": 2
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1088,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_DENIAL_OF_SERVICE",
+     "n_rows": 136975,
+     "correct_class_recall": 0.01222850885198029,
+     "error_rate": 0.9877714911480198,
+     "n_correct": 1675,
+     "pred_dist": {
+      "Normal": 135298,
+      "CyberAttack": 1675,
+      "NetworkFault": 2
+     },
+     "focus": true
+    }
+   ],
+   "all_run_metrics": [
+    {
+     "ExperimentRunId": 1054,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_IDLE",
+     "n_rows": 3611,
+     "correct_class_recall": 0.26280808640265857,
+     "error_rate": 0.7371919135973415,
+     "n_correct": 949,
+     "pred_dist": {
+      "Normal": 949,
+      "CyberAttack": 2072,
+      "NetworkFault": 590
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1055,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_WEB_TRAFFIC",
+     "n_rows": 3319,
+     "correct_class_recall": 0.14914130762277794,
+     "error_rate": 0.8508586923772221,
+     "n_correct": 495,
+     "pred_dist": {
+      "Normal": 495,
+      "CyberAttack": 2822,
+      "NetworkFault": 2
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1062,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_PACKET_LOSS",
+     "n_rows": 823,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 823,
+     "pred_dist": {
+      "NetworkFault": 823
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1066,
+     "MainLabel": "Normal",
+     "ScenarioCode": "NORMAL_FILE_TRANSFER",
+     "n_rows": 1442,
+     "correct_class_recall": 0.8536754507628294,
+     "error_rate": 0.14632454923717064,
+     "n_correct": 1231,
+     "pred_dist": {
+      "Normal": 1231,
+      "CyberAttack": 211
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1068,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_LATENCY_DEGRADATION",
+     "n_rows": 840,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 840,
+     "pred_dist": {
+      "NetworkFault": 840
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1086,
+     "MainLabel": "NetworkFault",
+     "ScenarioCode": "FAULT_CONNECTION_DROP",
+     "n_rows": 828,
+     "correct_class_recall": 0.24758454106280192,
+     "error_rate": 0.7524154589371981,
+     "n_correct": 205,
+     "pred_dist": {
+      "NetworkFault": 205,
+      "CyberAttack": 619,
+      "Normal": 4
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1087,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_RECONNAISSANCE",
+     "n_rows": 75947,
+     "correct_class_recall": 0.9998683292295943,
+     "error_rate": 0.00013167077040565633,
+     "n_correct": 75937,
+     "pred_dist": {
+      "CyberAttack": 75937,
+      "NetworkFault": 4,
+      "Normal": 6
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1088,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_DENIAL_OF_SERVICE",
+     "n_rows": 136975,
+     "correct_class_recall": 0.01222850885198029,
+     "error_rate": 0.9877714911480198,
+     "n_correct": 1675,
+     "pred_dist": {
+      "Normal": 135298,
+      "CyberAttack": 1675,
+      "NetworkFault": 2
+     },
+     "focus": true
+    },
+    {
+     "ExperimentRunId": 1094,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_MALWARE_LIKE",
+     "n_rows": 2293,
+     "correct_class_recall": 0.9005669428696031,
+     "error_rate": 0.09943305713039685,
+     "n_correct": 2065,
+     "pred_dist": {
+      "CyberAttack": 2065,
+      "Normal": 228
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1095,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_BRUTE_FORCE",
+     "n_rows": 494,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 494,
+     "pred_dist": {
+      "CyberAttack": 494
+     },
+     "focus": false
+    },
+    {
+     "ExperimentRunId": 1097,
+     "MainLabel": "CyberAttack",
+     "ScenarioCode": "ATTACK_SPOOFING",
+     "n_rows": 7036,
+     "correct_class_recall": 1.0,
+     "error_rate": 0.0,
+     "n_correct": 7036,
+     "pred_dist": {
+      "CyberAttack": 7036
+     },
+     "focus": false
+    }
+   ],
+   "cm_png": "arms/DROP7_CORE30_IND_OFF/cm_QAD_EDGEIDS_DROP7_CORE30_IND_OFF.png",
+   "predictions_csv": "arms/DROP7_CORE30_IND_OFF/test_predictions.csv"
+  },
+  "reinjection_audit": {
+   "arm": "DROP7_CORE30_IND_OFF",
+   "dropped_in_feature_columns": [],
+   "qos_scorer_feature_names": [
+    "QosLatencyAvgMs",
+    "QosJitterAvgMs",
+    "QosPacketLossAvgPercent",
+    "QosUptimeRatioPercent",
+    "QosReachabilityTransitionCount",
+    "QosOfflineDeviceCount",
+    "PacketRateDeviationFromWindowAvg",
+    "ByteRateDeviationFromWindowAvg"
+   ],
+   "protocol_scorer_feature_names": [
+    "SynCount",
+    "AckCount",
+    "FinCount",
+    "RstCount",
+    "SynRatio",
+    "AckRatio",
+    "FinRatio",
+    "RstRatio",
+    "UdpRatio",
+    "IcmpRatio",
+    "ActiveFlowCount",
+    "UniqueSourcePortCount",
+    "UniqueDestinationPortCount",
+    "UniqueDestinationCount"
+   ],
+   "probe_feats_had_drop7": [],
+   "pass": true
+  }
+ }
+]
