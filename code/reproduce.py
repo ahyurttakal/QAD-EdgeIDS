@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Reproduce the tables, figures and quoted numbers of the manuscript
-"Active QoS Probes Help Edge Intrusion Detectors Recognize Network Faults:
-A Labeled Fault-Attack Corpus and Held-Out-Run Evaluation" from the
-supplementary files.
-
+"""
 Usage (from the package root):
     python code/reproduce.py            # writes everything to ./output
     python code/reproduce.py --out DIR
