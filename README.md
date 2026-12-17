@@ -1,10 +1,3 @@
-# Supplementary material
-
-**Manuscript:** Active QoS Probes Help Edge Intrusion Detectors Recognize Network Faults: A Labeled Fault–Attack Corpus and Held-Out-Run Evaluation (submitted for publication)
-
-**Authors:** [author names]
-**Contact:** [corresponding author, e-mail]
-**Version:** 1.0, December 2026
 
 ## Contents
 
@@ -119,14 +112,3 @@ The collection platform stores no packet payloads. IP addresses are pseudonymize
 - **Figures.** The script draws the figures with matplotlib, so fonts can differ from the manuscript PDF. The plotted values are identical.
 - **Values from material not in this package.** Two statements rest on material that is not distributed: inference timing (Table VI is taken from the stored measurements) and the drift flag of the frozen ADWIN detector (off in all five folds, read from the saved model checkpoints). The checkpoints are available from the authors on request.
 
-## Not included
-
-Trained model files, raw packet captures, the HMAC key and the platform source code [available from the authors on request / at <link>].
-
-## License
-
-[Data: e.g., CC BY 4.0. Code: e.g., MIT.]
-
-## Citation
-
-[Authors], "Active QoS Probes Help Edge Intrusion Detectors Recognize Network Faults: A Labeled Fault–Attack Corpus and Held-Out-Run Evaluation," submitted for publication, 2026.
